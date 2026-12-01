@@ -1,28 +1,28 @@
 {
   "id": "do-prompt-ao-papel-v72",
   "lang": "en",
-  "url": "https://inematds.github.io/do-prompt-ao-papel-v72/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/en/",
   "nome": "From prompt to role",
   "sub": "Manage AI like someone on your team",
   "volta": {
-    "t": "INEMA.CLUB",
-    "href": "https://inema.club/"
+    "t": "ARCKHÉ",
+    "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
     "rot": "Core idea",
     "t": "Instead of the perfect prompt, the role",
     "texto": "A goal you can measure, context the agent already has, and one well-done example. Then training in rounds.",
     "link": "Go to the role sheet",
-    "href": "https://inematds.github.io/do-prompt-ao-papel-v72/aulas/papel/",
-    "href_en": "https://inematds.github.io/do-prompt-ao-papel-v72/en/aulas/papel/",
-    "href_es": "https://inematds.github.io/do-prompt-ao-papel-v72/es/aulas/papel/"
+    "href": "https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/aulas/papel/",
+    "href_en": "https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/en/aulas/papel/",
+    "href_es": "https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/es/aulas/papel/"
   },
-  "rodape": "INEMA.CLUB · open and free content · INEMA Learning v7.2 format · <a href=\"https://inema.club/\">inema.club</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a> · <a href=\"https://www.inema.club/cursos/387-do-prompt-ao-papel-gerencie-a-ia-como-alguem-da-equipe/\">Full course page on INEMA.CLUB</a>",
+  "rodape": "ARCKHÉ · open and free content · INEMA Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">inema.club</a> · <a href=\"https://www.inema.club/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a> · <a href=\"https://www.inema.club/cursos/387-do-prompt-ao-papel-gerencie-a-ia-como-alguem-da-equipe/\">Full course page on ARCKHÉ</a>",
   "videos": {
     "dpap-completo": {
       "titulo": "Forget the prompt: in 2027, you manage the AI (video in Portuguese)",
       "duracao": "5 min 11 s",
-      "mp4": "https://github.com/inematds/do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-completo.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-completo.mp4",
       "vtt": "assets/vtt/dpap-completo.vtt",
       "poster": "assets/img/videos/dpap-completo.jpg",
       "pagina": "https://www.youtube.com/watch?v=miP2vLsr6jE"
@@ -30,7 +30,7 @@
     "dpap-reel1": {
       "titulo": "Stop writing prompts: define the role (video in Portuguese)",
       "duracao": "51 s",
-      "mp4": "https://github.com/inematds/do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel1.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel1.mp4",
       "vtt": "assets/vtt/dpap-reel1.vtt",
       "poster": "assets/img/videos/dpap-reel1.jpg",
       "pagina": "https://www.youtube.com/watch?v=6L7V2d1iSoY",
@@ -39,7 +39,7 @@
     "dpap-reel2": {
       "titulo": "How to delegate to AI: a SMART goal (video in Portuguese)",
       "duracao": "46 s",
-      "mp4": "https://github.com/inematds/do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel2.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel2.mp4",
       "vtt": "assets/vtt/dpap-reel2.vtt",
       "poster": "assets/img/videos/dpap-reel2.jpg",
       "pagina": "https://www.youtube.com/watch?v=T945m2nfaAA",
@@ -48,7 +48,7 @@
     "dpap-reel3": {
       "titulo": "Train the agent like an employee (video in Portuguese)",
       "duracao": "53 s",
-      "mp4": "https://github.com/inematds/do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel3.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel3.mp4",
       "vtt": "assets/vtt/dpap-reel3.vtt",
       "poster": "assets/img/videos/dpap-reel3.jpg",
       "pagina": "https://www.youtube.com/watch?v=z60IMZwKrTM",
@@ -57,7 +57,7 @@
     "dpap-reel4": {
       "titulo": "An AI agent without breaking the bank (video in Portuguese)",
       "duracao": "40 s",
-      "mp4": "https://github.com/inematds/do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel4.mp4",
+      "mp4": "https://github.com/linnoff88-dev/arckhe-do-prompt-ao-papel-v72/releases/download/video-v1.0.0/dpap-reel4.mp4",
       "vtt": "assets/vtt/dpap-reel4.vtt",
       "poster": "assets/img/videos/dpap-reel4.jpg",
       "pagina": "https://www.youtube.com/watch?v=1yXmp-xTErI",
@@ -122,7 +122,7 @@
       {
         "t": "Who speaks in the course",
         "itens": [
-          "Nei Maldaner, from INEMA.CLUB: 40 years in technology, from programmer to company founder.",
+          "Nei Maldaner, from ARCKHÉ: 40 years in technology, from programmer to company founder.",
           "When the text says \"I\" or \"in my case,\" it is him telling how he works with AI agents today."
         ]
       }

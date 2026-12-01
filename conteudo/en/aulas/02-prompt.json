@@ -300,17 +300,17 @@
       "links": [
         {
           "t": "FEP 2026: each FEP technique, what died and what stayed",
-          "href": "https://inematds.github.io/FEP2026/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEP2026/",
           "icone": "lista"
         },
         {
           "t": "FEP: Prompt Engineering (the original course)",
-          "href": "https://inematds.github.io/FEP/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEP/",
           "icone": "caneta"
         },
         {
           "t": "FEP2: Prompt Engineering Masterclass",
-          "href": "https://inematds.github.io/FEP2/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEP2/",
           "icone": "camadas"
         }
       ]

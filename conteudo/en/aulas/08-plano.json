@@ -318,22 +318,22 @@
       "links": [
         {
           "t": "FEP → AGI: from prompt to intent",
-          "href": "https://inematds.github.io/FEP-AGI/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEP-AGI/",
           "icone": "camadas"
         },
         {
           "t": "FEC: Context Engineering Training",
-          "href": "https://inematds.github.io/FEC/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEC/",
           "icone": "pasta"
         },
         {
           "t": "From chat to agent: the four steps",
-          "href": "https://inematds.github.io/do-chat-ao-agente-v72/en/",
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/en/",
           "icone": "robo"
         },
         {
-          "t": "Open courses at INEMA.CLUB",
-          "href": "https://inema.club/",
+          "t": "Open courses at ARCKHÉ",
+          "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "seta"
         }
       ]

@@ -318,22 +318,22 @@
       "links": [
         {
           "t": "FEP → AGI: del prompt a la intención",
-          "href": "https://inematds.github.io/FEP-AGI/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEP-AGI/",
           "icone": "camadas"
         },
         {
           "t": "FEC: Formación de Ingeniería de Contexto",
-          "href": "https://inematds.github.io/FEC/",
+          "href": "https://linnoff88-dev.github.io/arckhe-FEC/",
           "icone": "pasta"
         },
         {
           "t": "Del chat al agente: los cuatro niveles",
-          "href": "https://inematds.github.io/do-chat-ao-agente-v72/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/es/",
           "icone": "robo"
         },
         {
-          "t": "Cursos abiertos en INEMA.CLUB",
-          "href": "https://inema.club/",
+          "t": "Cursos abiertos en ARCKHÉ",
+          "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "seta"
         }
       ]

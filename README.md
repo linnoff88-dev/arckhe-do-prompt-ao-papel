@@ -1,6 +1,6 @@
 # Do prompt ao papel
 
-Curso aberto e gratuito do ARCKHÉ, em 8 aulas (formato INEMA Learning v7.2), em portuguÃªs, inglÃªs e espanhol.
+Curso aberto e gratuito do ARCKHÉ, em 8 aulas (formato ARCKHÉ Learning v7.2), em portuguÃªs, inglÃªs e espanhol.
 
 **https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/** Â· [English](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/en/) Â· [EspaÃ±ol](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel-v72/es/)
 
@@ -30,9 +30,9 @@ ConteÃºdo: CC BY 4.0 Â· ARCKHÉ, conteÃºdo aberto e gratuito.
 
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/387-do-prompt-ao-papel-gerencie-a-ia-como-alguem-da-equipe/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/)
 
 ---
 
